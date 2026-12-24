@@ -58,7 +58,7 @@
   ribbon: 
     - {abbr: "GDG", title: "Google Developer Group"}
   social: 
-    - {name: "site", link: "https://homepages.cwi.nl/~as/"}
+    - {name: "site", link: "https://www.cebitec.uni-bielefeld.de/research-groups/623-genome-data-science"}
 - 
   id: 5
   name: "Victoria"
